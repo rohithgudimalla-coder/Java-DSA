@@ -85,6 +85,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0190-reverse-bits](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0190-reverse-bits/) | Easy |
 | [0222-count-complete-tree-nodes](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0222-count-complete-tree-nodes/) | Medium |
 ## DP on Trees
 | Problem Name | Difficulty |
@@ -111,4 +112,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0190-reverse-bits](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0190-reverse-bits/) | Easy |
 <!---LeetCode Topics End-->
