@@ -89,6 +89,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0191-number-of-1-bits](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0191-number-of-1-bits/) | Easy |
 | [0222-count-complete-tree-nodes](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0461-hamming-distance](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0461-hamming-distance/) | Easy |
+| [0693-binary-number-with-alternating-bits](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0693-binary-number-with-alternating-bits/) | Easy |
 ## DP on Trees
 | Problem Name | Difficulty |
 | ------- | ------- |
