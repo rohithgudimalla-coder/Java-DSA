@@ -75,6 +75,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0007-reverse-integer](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0007-reverse-integer/) | Medium |
 | [2119-a-number-after-a-double-reversal](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 ## Binary Search
