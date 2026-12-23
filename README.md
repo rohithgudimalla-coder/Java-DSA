@@ -86,6 +86,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0190-reverse-bits](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0190-reverse-bits/) | Easy |
+| [0191-number-of-1-bits](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0191-number-of-1-bits/) | Easy |
 | [0222-count-complete-tree-nodes](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0222-count-complete-tree-nodes/) | Medium |
 ## DP on Trees
 | Problem Name | Difficulty |
@@ -116,4 +117,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0190-reverse-bits](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0190-reverse-bits/) | Easy |
+| [0191-number-of-1-bits](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0191-number-of-1-bits/) | Easy |
 <!---LeetCode Topics End-->
