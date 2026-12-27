@@ -88,6 +88,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0190-reverse-bits](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0191-number-of-1-bits/) | Easy |
 | [0222-count-complete-tree-nodes](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0222-count-complete-tree-nodes/) | Medium |
+| [0338-counting-bits](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0338-counting-bits/) | Easy |
 | [0461-hamming-distance](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0461-hamming-distance/) | Easy |
 | [0693-binary-number-with-alternating-bits](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0693-binary-number-with-alternating-bits/) | Easy |
 ## DP on Trees
@@ -120,4 +121,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0190-reverse-bits](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0191-number-of-1-bits/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0338-counting-bits](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0338-counting-bits/) | Easy |
 <!---LeetCode Topics End-->
