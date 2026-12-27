@@ -3,15 +3,7 @@ class Solution {
         int a[]=new int[n+1];
         a[0]=0;
         for(int i=1;i<=n;i++){
-            int m=i;
-            int count=0;
-            while(m>0){
-                if((m&1)==1){
-                    count++;
-                }
-                m=m>>>1;
-            }
-            a[i]=count;
+           a[i]=a[i/2]+(i&1);
         }
         return a;
     }
