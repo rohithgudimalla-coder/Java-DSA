@@ -77,6 +77,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0007-reverse-integer/) | Medium |
 | [0067-add-binary](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0067-add-binary/) | Medium |
+| [0371-sum-of-two-integers](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0371-sum-of-two-integers/) | Medium |
 | [2119-a-number-after-a-double-reversal](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 ## Binary Search
@@ -91,6 +92,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0191-number-of-1-bits](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0191-number-of-1-bits/) | Easy |
 | [0222-count-complete-tree-nodes](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0338-counting-bits](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0338-counting-bits/) | Easy |
+| [0371-sum-of-two-integers](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0461-hamming-distance](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0461-hamming-distance/) | Easy |
 | [0693-binary-number-with-alternating-bits](https://github.com/rohithgudimalla-coder/Java-DSA/tree/main/0693-binary-number-with-alternating-bits/) | Easy |
 ## DP on Trees
